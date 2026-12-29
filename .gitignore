@@ -1,0 +1,35 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+config.json
+*.pem
+*.key
+
+# Environments and generated artifacts
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Private runtime data
+workspace/
+output/
+logs/
+*.log
+*.db
+*.db-*
+*.sqlite*
+
+# Editor and OS
+.idea/
+.vscode/
+.DS_Store
