@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, textarea, select { font-family: inherit; }
+button:focus-visible, textarea:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid #68b5a6; outline-offset: 3px; }

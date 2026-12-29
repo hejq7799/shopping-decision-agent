@@ -1,0 +1,12 @@
+{
+  "project": "shopping-decision-agent",
+  "files": 48,
+  "checks": {
+    "known_local_credentials": "pass",
+    "known_personal_identifiers": "pass",
+    "common_key_formats": "pass",
+    "no_git_history_or_runtime_databases": "pass",
+    "python_syntax": "pass"
+  },
+  "scope": "Static scan of the final publication files; not a guarantee against every possible sensitive value."
+}

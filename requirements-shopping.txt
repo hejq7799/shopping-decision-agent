@@ -1,0 +1,9 @@
+# Minimal runtime for shopping mode; original research dependencies are optional.
+fastapi==0.123.0
+uvicorn==0.35.0
+httpx==0.28.1
+pydantic==2.12.4
+pydantic-settings==2.12.0
+python-dotenv==1.1.0
+langgraph==1.0.3
+redis==7.3.0

@@ -1,0 +1,26 @@
+{
+  "earphones": {
+    "product": "耳机", "category": "数码", "offers": [
+      {"id": "E1", "title": "降噪耳机 · 标准配送", "seller": "案例商店 A", "price": 999, "currency": "CNY", "shipping_cny": 5, "delivery_days": 5, "return_policy": "7 天内可申请退货，寄回运费由买家承担", "easy_return": false, "ships_to": ["CN"], "note": "需核对型号、版本和官方保修条件。"},
+      {"id": "E2", "title": "降噪耳机 · 快速配送", "seller": "案例商店 B", "price": 1150, "currency": "CNY", "shipping_cny": 0, "delivery_days": 2, "return_policy": "7 天内可申请退货，寄回运费由买家承担", "easy_return": false, "ships_to": ["CN"], "note": "配送较快，购买前确认实际送达日期。"},
+      {"id": "E3", "title": "降噪耳机 · 便捷退货", "seller": "案例商店 C", "price": 1080, "currency": "CNY", "shipping_cny": 0, "delivery_days": 3, "return_policy": "15 天内可申请退货，提供上门取件", "easy_return": true, "ships_to": ["CN"], "note": "适合更看重退货便利性的买家。"},
+      {"id": "E4", "title": "降噪耳机 · 低价待核实", "seller": "案例商店 D", "price": 800, "currency": "CNY", "shipping_cny": null, "delivery_days": null, "return_policy": null, "easy_return": null, "ships_to": ["CN"], "note": "案例资料缺少运费、送达时间及退货条款。"}
+    ]
+  },
+  "running_shoes": {
+    "product": "跑鞋", "category": "鞋服", "offers": [
+      {"id": "R1", "title": "缓震跑鞋 · 标准配送", "seller": "案例商店 A", "price": 599, "currency": "CNY", "shipping_cny": 0, "delivery_days": 5, "return_policy": "7 天内可申请退货，寄回运费由买家承担", "easy_return": false, "ships_to": ["CN"], "note": "购买前需核对脚长和尺码表。"},
+      {"id": "R2", "title": "缓震跑鞋 · 快速配送", "seller": "案例商店 B", "price": 699, "currency": "CNY", "shipping_cny": 12, "delivery_days": 2, "return_policy": "7 天内可申请退货，寄回运费由买家承担", "easy_return": false, "ships_to": ["CN"], "note": "配送较快，需核对尺码库存。"},
+      {"id": "R3", "title": "缓震跑鞋 · 便捷退货", "seller": "案例商店 C", "price": 649, "currency": "CNY", "shipping_cny": 0, "delivery_days": 3, "return_policy": "15 天内可申请退货，提供上门取件", "easy_return": true, "ships_to": ["CN"], "note": "适合担心尺码不合适的买家。"},
+      {"id": "R4", "title": "缓震跑鞋 · 运费待核实", "seller": "案例商店 D", "price": 499, "currency": "CNY", "shipping_cny": null, "delivery_days": null, "return_policy": null, "easy_return": null, "ships_to": ["CN"], "note": "案例资料缺少运费、送达时间及退货条款。"}
+    ]
+  },
+  "tents": {
+    "product": "帐篷", "category": "户外", "offers": [
+      {"id": "T1", "title": "双人帐篷 · 轻量版", "seller": "案例商店 A", "price": 799, "currency": "CNY", "shipping_cny": 20, "delivery_days": 5, "return_policy": "7 天内可申请退货，寄回运费由买家承担", "easy_return": false, "ships_to": ["CN"], "note": "需核对重量、收纳尺寸和使用季节。"},
+      {"id": "T2", "title": "双人帐篷 · 快速配送", "seller": "案例商店 B", "price": 999, "currency": "CNY", "shipping_cny": 30, "delivery_days": 2, "return_policy": "7 天内可申请退货，寄回运费由买家承担", "easy_return": false, "ships_to": ["CN"], "note": "适合有明确出行日期的买家。"},
+      {"id": "T3", "title": "双人帐篷 · 便捷退货", "seller": "案例商店 C", "price": 899, "currency": "CNY", "shipping_cny": 0, "delivery_days": 3, "return_policy": "15 天内可申请退货，提供上门取件", "easy_return": true, "ships_to": ["CN"], "note": "方便收到后检查空间及配件。"},
+      {"id": "T4", "title": "双人帐篷 · 配送资格待核实", "seller": "案例商店 D", "price": 699, "currency": "CNY", "shipping_cny": null, "delivery_days": null, "return_policy": null, "easy_return": null, "ships_to": null, "note": "案例资料尚未确认能否配送到收货地。"}
+    ]
+  }
+}

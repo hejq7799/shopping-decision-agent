@@ -1,0 +1,386 @@
+[
+  {
+    "name": "product",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "键盘",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "available": true,
+    "age": 60,
+    "expected": "search"
+  },
+  {
+    "name": "destination",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "北京",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "available": true,
+    "age": 60,
+    "expected": "search"
+  },
+  {
+    "name": "brand",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌乙",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "available": true,
+    "age": 60,
+    "expected": "search"
+  },
+  {
+    "name": "model",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号乙",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "available": true,
+    "age": 60,
+    "expected": "search"
+  },
+  {
+    "name": "specs",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "有线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "available": true,
+    "age": 60,
+    "expected": "search"
+  },
+  {
+    "name": "use_case",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "游戏",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "available": true,
+    "age": 60,
+    "expected": "search"
+  },
+  {
+    "name": "budget",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1000,
+      "priority": "综合",
+      "days": 7
+    },
+    "available": true,
+    "age": 60,
+    "expected": "reuse"
+  },
+  {
+    "name": "priority",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "退货",
+      "days": 7
+    },
+    "available": true,
+    "age": 60,
+    "expected": "reuse"
+  },
+  {
+    "name": "days",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 2
+    },
+    "available": true,
+    "age": 60,
+    "expected": "reuse"
+  },
+  {
+    "name": "empty",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "available": false,
+    "age": 60,
+    "expected": "search"
+  },
+  {
+    "name": "expired",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "available": true,
+    "age": 901,
+    "expected": "search"
+  },
+  {
+    "name": "fresh",
+    "old": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "new": {
+      "product": "耳机",
+      "destination": "上海",
+      "brand": "品牌甲",
+      "model": "型号甲",
+      "specs": {
+        "connection": "无线"
+      },
+      "use_case": "通勤",
+      "budget": 1500,
+      "priority": "综合",
+      "days": 7
+    },
+    "available": true,
+    "age": 60,
+    "expected": "reuse"
+  }
+]
